@@ -1,0 +1,6 @@
+{
+  "name": "Vaat — Maharashtra Activity Network",
+  "description": "A small-group outdoor and community activity network connecting trekkers, cyclists, runners, riders, and sports clubs across Maharashtra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
